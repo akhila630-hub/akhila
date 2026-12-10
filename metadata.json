@@ -1,0 +1,6 @@
+{
+  "name": "The Lost & Found Detective",
+  "description": "AI-powered Lost & Found platform that connects lost-item reports with found submissions using a four-agent workflow for visual analysis, matching, privacy-preserving ownership verification, and return coordination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
